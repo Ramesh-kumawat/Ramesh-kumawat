@@ -1,103 +1,63 @@
-<!--<video autoplay="autoplay" loop="loop" src="https://github.com/user-attachments/assets/fd440e70-99b2-432e-bf1d-9eec3950f26a"/>
-   --> 
-   
-   <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=gradient"/>
+<h1 align="center">Hi, I'm Ramesh Kumawat 👋</h1>
 
-<h1 align="center">Hi, I'm Ramesh Kumawat 👋 </h1>
+<h3 align="center">Full Stack Web Developer · Ottawa, Canada · Open to work across Canada</h3>
 
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=Ramesh-kumawat.Ramesh-kumawat&left_color=royalblue&right_color=black"  />
-<h3 align="center">Aspiring Full Stack Developer from India </h3>
+<p align="center">
+  <a href="https://ramesh-portfolio-one.vercel.app">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/rameshkumawat">LinkedIn</a> ·
+  <a href="mailto:rameshkumawat5908@gmail.com">Email</a>
+</p>
 
-❤️ I prefer any language because i am a quick learner on frontend and backend with MySQL and/or MongoDB and/or PostgreSQL on backend
-🤔 I'm currently studying full stack software development.
+## About me
 
-✨ I study:  full stack software development 
+- 🎓 Full Stack Software Development, Lambton College, Ottawa (2024–2026) · B.Tech, S. N. Patel Institute, Surat (2018–2022)
+- 💼 Software Development Intern at BeetonZ Infotech (2023) and Web Development Intern at NMR Enterprise (2021)
+- 🏆 Guard-Me Academic Award, Lambton College — highest GPA, Fall 2024
+- 🔭 Looking for junior / new-grad web developer roles — remote anywhere in Canada or Ottawa hybrid
+- 💬 Ask me about React, JavaScript, REST APIs, and full stack development
 
+## Skills
 
+**Languages:** JavaScript, Java, Python, SQL, HTML5, CSS3
+**Frontend:** React, Redux (academic), responsive UI
+**Backend & APIs:** RESTful APIs, Node.js
+**Tools:** Git, GitHub, npm, Docker, AWS (academic), VS Code
+**Ways of working:** Agile, API integration, UI development
 
-## About me:
-- 😄 I'm a Java developer
-- 🔭 I’m looking to collaborate on commercial projects and startups
-- 📫 How to reach me: [Email](RameshKumawat5908@gmail.com)
-- 💬 Ask me about `Frontend` or `Backend`
+## Featured projects
 
+- **[Real-Time Cryptocurrency Tracker](https://github.com/Ramesh-kumawat/Real-Time-Cryptocurrency-Tracker)** — React app with live data from the CoinGecko API
+- **[r-music-player](https://github.com/Ramesh-kumawat/r-music-player)** — Modern music streaming app with multiple API sources (JavaScript)
+- **[Cutting Board Website](https://github.com/Ramesh-kumawat/Cutting-Board-Website)** — Responsive website built with HTML5/CSS3
+- **[GPS Map on Photo](https://github.com/Ramesh-kumawat/GpsMaponPhoto)** — Android app using the Google Maps API (Java)
+- **[Currency Convertor](https://github.com/Ramesh-kumawat/Currency-Convertor)** — JavaScript currency conversion app
 
-## My stack:
-- 1+ years of experience in java, android studio, python
-- 1+ years of experience in full stack software development 
-- 🏆 Chat bots (Telegram, Twitter, Facebook Messenger)
-- ❤️ API, RESTful API, GraphQL
-- HTML/CSS, Javascript
-- git, docker
-- SQL, MySQL, NoSQL, PostgreSQL, MongoDB ...
-- LocalStorage, SessionStorage
+## Languages and Tools
 
-## Languages and Tools:
 <div align="left">
- <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  /></code>
+  <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo" /></code>
   <img width="12" />
-  <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  /></code>
+  <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo" /></code>
   <img width="12" />
-  <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  /></code>
+  <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo" /></code>
   <img width="12" />
-  <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  /></code>
+  <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo" /></code>
   <img width="12" />
-  <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  /></code>
+  <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo" /></code>
   <img width="12" />
-  <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" alt="docker logo"  /></code>
+  <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs logo" /></code>
   <img width="12" />
-  <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo"  /></code>
+  <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="java logo" /></code>
   <img width="12" />
-  <code><img src="https://skillicons.dev/icons?i=github" height="30" alt="github logo"  /></code>
+  <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo" /></code>
   <img width="12" />
-  <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" height="30" alt="gitlab logo"  /></code>
- <img width="12" />
-  <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-original.svg" height="30" alt="jquery logo"  /></code>
+  <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql logo" /></code>
   <img width="12" />
-  <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="30" alt="mongodb logo"  /></code>
+  <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" alt="postgresql logo" /></code>
   <img width="12" />
-  <code><img src="https://skillicons.dev/icons?i=mysql" height="30" alt="mysql logo"  /></code>
- <img width="12" />
-  <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs logo"  /></code>
+  <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" alt="docker logo" /></code>
   <img width="12" />
-  <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="30" alt="npm logo"  /></code>
-  <img width="12" />
-  <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="30" alt="oracle logo"  /></code>
-  <img width="12" />
-  <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" alt="postgresql logo"  /></code>
-  <img width="12" />
-  <code><img src="https://cdn.simpleicons.org/ubuntu/E95420" height="30" alt="ubuntu logo"  /></code>
-  <img width="12" />
-  <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  /></code>
-  <img width="12" />
-  <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webpack/webpack-original.svg" height="30" alt="webpack logo"  /></code>
+  <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo" /></code>
 </div>
 
-
-## My Journey
-<p>
-  <img width="495" src="https://raw.githubusercontent.com/Ramesh-kumawat/Ramesh-kumawat/main/assets/most-used-languages.svg" alt="Most used languages" />
-</p>
-
-## My Rewards
-<p>
-  <img width="495" src="https://raw.githubusercontent.com/Ramesh-kumawat/Ramesh-kumawat/main/assets/profile-rewards.svg" alt="GitHub profile rewards" />
-</p>
-
-## Feeding...
-<picture>
-  <!-- If user has dark mode enabled -->
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ramesh-kumawat/Ramesh-kumawat/output/github-contribution-grid-snake-dark.svg">
-  
-  <!-- If user has light mode enabled -->
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ramesh-kumawat/Ramesh-kumawat/output/github-contribution-grid-snake.svg">
-  
-  <!-- Default fallback image -->
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Ramesh-kumawat/Ramesh-kumawat/output/github-contribution-grid-snake.svg">
-</picture>
-
-##
-<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> <em><b>I genuinely enjoy connecting with new people</b> so if you'd like to say <b>hi, I'd be delighted to get to know you better!</b> :)</em>
-
-
-   <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=gradient&section=footer"/>
+<p align="center"><em>I genuinely enjoy connecting with new people — if you'd like to say hi, I'd be delighted to hear from you!</em></p>
