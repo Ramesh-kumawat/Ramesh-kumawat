@@ -103,8 +103,8 @@ $ npx meet-ramesh
 ### 📊 GitHub in numbers
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Ramesh-kumawat&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=1F6FEB" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ramesh-kumawat&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7" alt="Top languages" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ramesh-kumawat&theme=tokyonight" alt="GitHub profile details" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ramesh-kumawat&theme=tokyonight" alt="Repos per language" />
 </p>
 
 <p align="center">
